@@ -1,0 +1,6 @@
+path: C:\Users\dairpago\Downloads\Sistema Verde\ds_disco
+train: train/images
+val: valid/images
+ 
+nc: 2
+names: ['disco_movimiento', 'disco_no_movimiento']
